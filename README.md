@@ -152,3 +152,7 @@ npm run build
 - [System Architecture & Diagrams](docs/ARCHITECTURE.md)
 - [REST API Reference](docs/API.md)
 - Interactive OpenAPI Docs: `http://localhost:8000/docs` when backend is running.
+
+live link:
+frontend- https://fintrack-ai-rqb2.vercel.app/
+backend -https://fintrack-ai-n2kj.onrender.com/
